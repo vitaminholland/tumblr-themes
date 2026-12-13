@@ -1,4 +1,5 @@
-<h2><b>terms of use / kindly read and understand before using my content</b></h2>
+<b>terms of use / kindly read and understand before using my content</b>
+<p></p>
 <b>by using my layouts, you agree to the following:</b>
 <p>
 <ul>
