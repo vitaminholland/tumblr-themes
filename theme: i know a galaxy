@@ -743,6 +743,8 @@ width: calc({text:Post Width} + 506px);
 width: 350px;
 align-items: flex-start;
 display: flex;
+position: sticky;
+top: 151px;
 }
 
 .icon-image {
