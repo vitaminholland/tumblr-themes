@@ -1,5 +1,6 @@
 <h2><b>terms of use / kindly read and understand before using my content</b></h2>
 <b>by using my layouts, you agree to the following:</b>
+<br>
 <ul>
 <li>Reblog if using any of what I made.</li>
 <li>Under no circumstances can you move or delete the credit link found on the bottom right of the page that leads back to my blog.</li>
